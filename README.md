@@ -3,8 +3,7 @@
 A modern, minimalist Weather Dashboard built with vanilla JavaScript and the OpenWeatherMap API. This project features a "Glassmorphism" UI—using frosted-glass effects and semi-transparent layers to create a sleek, airy aesthetic.
 
 ## 🖼️ Preview
-![Weather App Dashboard Preview](https://github.com/user-attachments/assets/08afd4eb-e195-4d44-9d59-9554de2f98e3
-)
+![Weather App Dashboard Preview](https://github.com/user-attachments/assets/64861b6d-db75-4b28-be6d-dc6bd5d7fcd6)
 
 ---
 
